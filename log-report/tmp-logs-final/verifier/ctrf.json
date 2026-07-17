@@ -1,0 +1,23 @@
+{
+  "results": {
+    "tool": {
+      "name": "pytest",
+      "version": "8.4.1"
+    },
+    "summary": {
+      "tests": 5,
+      "passed": 5,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0,
+      "time": 0.0
+    },
+    "tests": [
+      {"name": "test_report_is_json_object", "status": "passed"},
+      {"name": "test_report_has_exact_keys", "status": "passed"},
+      {"name": "test_total_requests", "status": "passed"},
+      {"name": "test_unique_ips", "status": "passed"},
+      {"name": "test_top_path", "status": "passed"}
+    ]
+  }
+}

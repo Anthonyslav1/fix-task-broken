@@ -1,0 +1,43 @@
+EEE                                                                      [100%]
+==================================== ERRORS ====================================
+____________________ ERROR at setup of test_total_requests _____________________
+
+    @pytest.fixture
+    def report_data():
+        report_path = Path("/app/report.json")
+>       assert report_path.exists(), "no report.json found"
+E       AssertionError: no report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:8: AssertionError
+______________________ ERROR at setup of test_unique_ips _______________________
+
+    @pytest.fixture
+    def report_data():
+        report_path = Path("/app/report.json")
+>       assert report_path.exists(), "no report.json found"
+E       AssertionError: no report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:8: AssertionError
+_______________________ ERROR at setup of test_top_path ________________________
+
+    @pytest.fixture
+    def report_data():
+        report_path = Path("/app/report.json")
+>       assert report_path.exists(), "no report.json found"
+E       AssertionError: no report.json found
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/report.json').exists
+
+/tests/test_outputs.py:8: AssertionError
+=========================== short test summary info ============================
+ERROR ../tests/test_outputs.py::test_total_requests - AssertionError: no repo...
+ERROR ../tests/test_outputs.py::test_unique_ips - AssertionError: no report.j...
+ERROR ../tests/test_outputs.py::test_top_path - AssertionError: no report.jso...
+3 errors in 0.40s
